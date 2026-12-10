@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef3f8;
+}
+
+.box {
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 24px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px;
+  background-color: #2a9d8f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.error {
+  color: #c0392b;
+}
+
+.success {
+  color: #1b7f3b;
+}
